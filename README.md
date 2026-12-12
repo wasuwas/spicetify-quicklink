@@ -1,33 +1,25 @@
 # QuickLink
 
-A lightweight [Spicetify](https://spicetify.app/) extension that adds a one-click link button to Spotify's playback bar to copy the currently playing track or episode URL.
-
-再生バーにボタンを1つ追加し、再生中の曲やポッドキャストの共有リンクをワンクリックでコピーできるSpicetify拡張機能です。
+A [Spicetify](https://spicetify.app/) extension that adds a button to the Spotify playback bar to copy the link to the currently playing track or podcast episode.
 
 ![QuickLink Preview](preview.png)
 
-## Features
-
-- **One-click copy** — Places a link icon on the left edge of the right-side playback bar controls.
-- **Tracks & podcasts** — Copies clean `https://open.spotify.com/track/...` and `https://open.spotify.com/episode/...` URLs.
-- **Instant feedback** — Shows a Spotify notification and briefly switches the icon to a checkmark when copied.
-- **Resilient mounting** — Automatically re-attaches if Spotify rebuilds the playback bar.
-- **English & Japanese** — Automatically matches your Spotify language setting.
+Clicking the link icon on the right side of the playback bar copies the `open.spotify.com` URL to your clipboard, shows a notification, and briefly swaps the icon to a checkmark.
 
 ## Installation
 
-### Via Spicetify Marketplace (Recommended)
+### Spicetify Marketplace
 
 1. Open **Marketplace** in Spotify.
-2. Search for **QuickLink** under the **Extensions** tab.
+2. Search for **QuickLink** in the **Extensions** tab.
 3. Click **Install** and reload Spotify.
 
-### Manual Installation
+### Manual
 
 1. Download [`quicklink.js`](quicklink.js) into your Spicetify `Extensions` folder:
-   - **Windows**: `%APPDATA%\spicetify\Extensions\`
-   - **macOS / Linux**: `~/.config/spicetify/Extensions/`
-2. Enable and apply the extension:
+   - Windows: `%APPDATA%\spicetify\Extensions\`
+   - macOS / Linux: `~/.config/spicetify/Extensions/`
+2. Enable and apply it:
    ```bash
    spicetify config extensions quicklink.js
    spicetify apply

@@ -1,7 +1,7 @@
 [
   {
     "name": "QuickLink",
-    "description": "Copy the currently playing Spotify track or episode link in one click from the playback bar.",
+    "description": "Adds a playback bar button to copy the current Spotify track or episode link.",
     "preview": "preview.png",
     "main": "quicklink.js",
     "readme": "README.md",

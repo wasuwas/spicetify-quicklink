@@ -1,6 +1,6 @@
 // NAME: QuickLink
 // AUTHOR: wasuwas
-// DESCRIPTION: Copy the currently playing Spotify track or episode link in one click from the playback bar.
+// DESCRIPTION: Adds a playback bar button to copy the current Spotify track or episode link.
 (async function quickLink() {
   while (!globalThis.Spicetify?.Player || !Spicetify.Platform || !document.body) {
     await new Promise((resolve) => setTimeout(resolve, 300));
@@ -89,7 +89,7 @@
     }, 1500);
   });
 
-  // Anchor to Spotify's built-in playback bar buttons so mounting stays resilient across UI updates.
+  // Anchor to Spotify's built-in playback bar buttons so this works across layout changes.
   const ANCHORS = [
     "lyrics-button",
     "pip-toggle-button",
