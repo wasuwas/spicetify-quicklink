@@ -1,0 +1,17 @@
+[
+  {
+    "name": "QuickLink",
+    "description": "Copy the currently playing Spotify track or episode link in one click from the playback bar.",
+    "preview": "preview.png",
+    "main": "quicklink.js",
+    "readme": "README.md",
+    "branch": "main",
+    "authors": [
+      {
+        "name": "wasuwas",
+        "url": "https://github.com/wasuwas"
+      }
+    ],
+    "tags": ["copy", "link", "share", "playbar", "utility"]
+  }
+]
